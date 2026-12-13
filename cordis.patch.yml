@@ -1,0 +1,6 @@
+# MCP connections: one Host row registers the management tool; its Client half
+# adds the Settings page. Both read and write the shipped MCP manager.
+- insert:
+    - id: mcp-connections
+      name: 'dsh-mcp-connections'
+      config: {}

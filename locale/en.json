@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MCP connections",
+    "description": "One place to manage the MCP servers of this profile. Open Settings → MCP connections to see every configured server with its live status and discovered tool count, add or edit Streamable HTTP and local stdio servers, sign in to OAuth-protected servers, test a connection, restart it, enable or disable it, or remove it. The agent tool mcp_connections performs the same operations from chat. Changes are saved to the current profile and applied immediately; adding a stdio server runs the command you enter on this machine, so only add servers you trust. On DSH 0.3.0 and later an entry uses the manager's native OAuth (the oauth field: DSH owns discovery, registration, the browser callback, refresh and sign-out); earlier releases use this plugin's authorization-code flow with PKCE and dynamic client registration, storing the grant in the credentials store and refreshing it automatically. Either flow works with on-demand tool loading (toolLoading=on-demand). Servers registered by other plugins are listed read-only."
+  }
+}

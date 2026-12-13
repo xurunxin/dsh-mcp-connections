@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="MCP connections">
+  <rect x="4.5" y="13" width="9.5" height="10" rx="2.6" fill="#2f6fed"/>
+  <rect x="14" y="15.2" width="7" height="2.1" rx="1.05" fill="#2f6fed"/>
+  <rect x="14" y="18.7" width="7" height="2.1" rx="1.05" fill="#2f6fed"/>
+  <path d="M22.4 11.6h4.9a2.4 2.4 0 0 1 2.4 2.4v8a2.4 2.4 0 0 1-2.4 2.4h-4.9" fill="none" stroke="#2f6fed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="29.2" cy="18" r="2" fill="#7aa7f5"/>
+</svg>

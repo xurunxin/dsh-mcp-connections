@@ -1,0 +1,43 @@
+{
+  "name": "dsh-mcp-connections",
+  "version": "1.1.1",
+  "private": true,
+  "description": "MCP connection manager: list, add, edit, OAuth sign-in, test, restart and remove MCP servers from Settings or from chat.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "oauth.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/entry.mjs && node test/host.mjs",
+    "check": "node --check index.js && node --check oauth.js && node --check client.js && npm test"
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.2.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
