@@ -3,6 +3,7 @@
   "version": "1.1.1",
   "private": true,
   "description": "MCP connection manager: list, add, edit, OAuth sign-in, test, restart and remove MCP servers from Settings or from chat.",
+  "license": "MIT",
   "type": "module",
   "exports": {
     ".": "./index.js",
@@ -17,6 +18,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "README.md",
+    "LICENSE",
     "icon.svg"
   ],
   "scripts": {

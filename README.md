@@ -132,3 +132,7 @@ now name (with the manager's reason) instead of reporting it as unknown.
 
 The bundle has no configuration of its own; manage servers on the page or with
 the tool.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
